@@ -11,9 +11,6 @@ speeds and difficulty. The most time-critical parts of the game were rewritten i
 | Processor cycles per update, average | 26,243 | **8,565** (67% less) |
 | Processor cycles per update, worst measured | 66,685 | **23,645** (65% less) |
 
-The cycles were measured on mod25, which does the same work while playing. One frame has 29,780 cycles. In a larger
-test the longest update took 28,200, and one frame was shown twice.
-
 ## What changed
 
 - **Smooth movement:** the player, camera and scrolling are updated 60 times per second. Enemies, weapons and
